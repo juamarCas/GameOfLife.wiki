@@ -22,14 +22,31 @@ The properties are:
 * aliveColor, Color: The color of the cell when is alive.
 * int row, int col: Position in the matrix, only used for debug purpose.<br/>
 
-This contains only 2 public methods: 
+The public methods are: 
 1. void Kill(): it changes the state of the cell to "dead".
 2. void Revive(): it changes the state of the cell to "alive".
 
-### Player
+#### Player
 The only action this class does is when the user clicks on a cell to change its state.<br/>
 
 The properties are: 
 * layer, LayerMask: Layer that the raycast will point to. 
 * raycastHelper, RaycastHelper: A custom class that contains raycasting actions.<br/>
+
+#### GameManager
+This class has the main methods that manage the functionality of the game.<br/>
+
+The properties are: 
+* counter, int: Helps to count the alive cells around one cell.
+* waitTime, float: It determines the refresh rate of the game. 
+* size, int: Size of the cell 2D array.
+* xInit, float: X position where the spawner will start.
+* yInit, float: Y position where the spawner will start.
+* automatic, bool: If the user wants to refresh the game automatically or not.
+* spawnPos, Transform Position of the cell that is going to be instantiated. 
+* spawner, Spawner: A custom class that contains the spawn methods. <br/>
+
+
+ 
+
  
