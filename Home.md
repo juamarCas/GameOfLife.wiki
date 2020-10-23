@@ -2,7 +2,7 @@
 
 ## Abstract
 The game of life is a mathematical game created by Jhon Horton Conway (check the [Wikipedia](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)). In this game, there is no player, and the only interaction the user has with the game is selecting the initial state<br/>
-This consists of a simulation of the behavior of some *cells* that in some conditions imposed by the __rules__ they revive or die.
+This consists of a simulation of the behavior of some *cells* that in some conditions imposed by the __rules__ they live or die.
 
 ### The rules
 1. If an alive cell has 2 or 3 alive cells around it stays alive. Unlike it has less than 2, the cell dies due to the loneliness, and it has more than 3 it dies due to the overpopulation.<br/>
