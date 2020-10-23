@@ -46,6 +46,15 @@ The properties are:
 * spawnPos, Transform Position of the cell that is going to be instantiated. 
 * spawner, Spawner: A custom class that contains the spawn methods. <br/>
 
+The public methods are: 
+
+1. void NextFrame(): Update the game state.
+2. void Clear(): Kills all the cells.
+3. void SetAutomatic(): Toggles the automatic variable. 
+4. void SetWaitTime(float): Set the refresh rate
+
+## The UI
+
 
  
 
