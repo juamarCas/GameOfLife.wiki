@@ -53,7 +53,7 @@ The public methods are:
 3. void SetAutomatic(): Toggles the automatic variable. 
 4. void SetWaitTime(float): Set the refresh rate
 
-\* Note: This code does not automatically set (yet) the scale of the cells in order to fit in the space, by now<br/>
+\* __Note__: This code does not automatically set (yet) the scale of the cells in order to fit in the space, by now<br/>
 has to be changed manually in code.
 
 ## The UI
