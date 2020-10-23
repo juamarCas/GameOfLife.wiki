@@ -7,7 +7,7 @@ This consists of a simulation of the behavior of some *cells* that in some condi
 ### The rules
 1. If an alive cell has 2 or 3 alive cells around it stays alive. Unlike it has less than 2, the cell dies due to the loneliness, and it has more than 3 it dies due to the overpopulation.<br/>
 
-2. If a dead cell has exactly 3 alive cells around it revives otherwise, it still dead.
+2. If a dead cell has exactly 3 alive cells around, it revives otherwise, it still dead.
 
 ## Code design
 This section will discuss the important classes that use the project.
@@ -57,6 +57,14 @@ The public methods are:
 has to be changed manually in code.
 
 ## The UI
+![](https://github.com/juamarCas/GameOfLife/blob/main/Assets/Images/UI.jpeg?raw=true) <br/>
+
+* Automatic: set if the user wanta an automatic refresh of the game.
+* Refresh rate: Set the time in seconds of the refresh.
+* Update: Update the waitTime variable with the value that has the input field for the refresh rate.
+* Clear: Kills all the cells.
+* Next: Manually refresh the game. <br/>
+
 
 
  
