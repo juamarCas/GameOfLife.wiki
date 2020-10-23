@@ -10,7 +10,7 @@ This consists of a simulation of the behavior of some *cells* that in some condi
 2. If a dead cell has exactly 3 alive cells around it revives otherwise, it still dead.
 
 ## Code design
-This section will discuss the classes that use the project.
+This section will discuss the important classes that use the project.
 
 ### Classes
 
@@ -21,5 +21,15 @@ The properties are:
 * deadColor, Color: The color of the cell when is dead.
 * aliveColor, Color: The color of the cell when is alive.
 * int row, int col: Position in the matrix, only used for debug purpose.<br/>
+
 This contains only 2 public methods: 
-1. void Kill() that change the
+1. void Kill(): it changes the state of the cell to "dead".
+2. void Revive(): it changes the state of the cell to "alive".
+
+### Player
+The only action this class does is when the user clicks on a cell to change its state.<br/>
+
+The properties are: 
+* layer, LayerMask: Layer that the raycast will point to. 
+* raycastHelper, RaycastHelper: A custom class that contains raycasting actions.<br/>
+ 
