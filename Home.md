@@ -7,7 +7,7 @@ This consists of a simulation of the behavior of some *cells* that in some condi
 ### The rules
 1. If an alive cell has 2 or 3 alive cells around it stays alive. Unlike it has less than 2, the cell dies due to the loneliness, and it has more than 3 it dies due to the overpopulation.<br/>
 
-2. If a dead cell has exactly 3 alive cells around, it revives otherwise, it still dead.
+2. If a dead cell has exactly 3 alive cells around, it revives otherwise, it remains dead.
 
 ## Code design
 This section will discuss the important classes that use the project.
